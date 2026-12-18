@@ -1,0 +1,6 @@
+{
+  "name": "CutReel",
+  "description": "Precision browser-based video cutter with visual timeline demarcation, scene-edge adjustment, and IndexedDB clip folders.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
